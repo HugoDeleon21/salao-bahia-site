@@ -49,15 +49,15 @@ body {
 }
 
 section {
-  padding: 3rem 2rem;
+  padding: 2rem 1.5rem;
   margin: 0 auto;
-  max-width: 1200px;
+  max-width: 1400px;
 }
 
 .header section {
   display: flex;
   align-items: center;
-  justify-content: flex-start;
+  justify-content: center;
   padding-top: 1.5rem;
   padding-bottom: 1.5rem;
 }
@@ -101,7 +101,7 @@ section {
 .home {
   max-width: none;
   position: relative;
-  min-height: calc(100vh - 80px);
+  min-height: 52vh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -168,7 +168,7 @@ section {
 /* INICIO DA SEÇÃO SOBRE */
 
 .sobre{
-  padding-top: 36px;
+  padding-top: 2rem;
 }
 
 .sobre .title{
@@ -215,7 +215,7 @@ section {
 .sobre__text{
   font-family: var(--font-card-text);
   color: rgba(255,255,255,0.78);
-  font-size: 1.4rem;
+  font-size: 1.8rem;
   line-height: 1.7;
   margin-top: 10px;
 }
@@ -225,7 +225,7 @@ section {
 /* INICIO DA SEÇÃO GALERIA */
 
 .galeria{
-  padding-top: 36px;
+  padding-top: 2rem;
 }
 
 .galeria .title{
@@ -244,7 +244,7 @@ section {
 
 .galeria__row{
   display: grid;
-  grid-template-columns: 1fr 300px;
+  grid-template-columns: minmax(0, 1fr);
   gap: 28px;
   align-items: start;
 }
@@ -295,16 +295,6 @@ section {
   aspect-ratio: 2.2 / 1;
 }
 
-.galeria__destaquesTitle{
-  text-align: center;
-  font-weight: 600;
-  font-family: var(--font-title); 
-  color: rgba(255,255,255,0.92);
-  letter-spacing: 1px;
-  font-size: 3rem;
-  margin-bottom: 14px;
-}
-
 .galeria__item--tall{
   aspect-ratio: 1 / 2.07;
 }
@@ -326,7 +316,7 @@ section {
 /* INÍCIO DA SEÇÃO SERVIÇOS */
 
 .servicos{
-  padding-top: 36px;
+  padding-top: 2rem;
 }
 
 .servicos .title{
@@ -438,7 +428,7 @@ section {
 /* INICIO SEÇÃO PROFISSIONAIS */
 
 .profissionais{
-  padding-top: 36px;
+  padding-top: 2rem;
 }
 
 .profissionais .title{
@@ -534,7 +524,7 @@ section {
 /* INICIO DA SECAO ENDEREÇO */
 
 .endereco{
-  padding-top: 36px;
+  padding-top: 2rem;
 }
 
 .endereco .title{
@@ -569,7 +559,7 @@ section {
 /* ====== INICIO DA SEÇÃO HORARIO ====== */
 
 .horarios{
-  padding-top: 36px;
+  padding-top: 2rem;
 }
 
 .horarios .title{
@@ -650,7 +640,6 @@ section {
 /* ====== RESPONSIVO: HOME (menos altura no mobile) ====== */
 @media (max-width: 480px){
   .home{
-    min-height: 55vh;
     padding: 28px 16px;
   }
 
@@ -672,7 +661,7 @@ section {
   }
 
   section{
-    padding: 2.2rem 1.4rem;
+    padding: 1.6rem 1.2rem;
   }
 
   /* NAVBAR (MELHORADA) */
@@ -708,7 +697,7 @@ section {
 
   /* HOME */
   .home{
-    min-height: 70vh;
+    min-height: 48vh;
     padding: 26px 14px;
   }
 
@@ -718,6 +707,15 @@ section {
 
   .home__subtitle{
     font-size: 2.0rem;
+  }
+
+  .sobre,
+  .galeria,
+  .servicos,
+  .profissionais,
+  .endereco,
+  .horarios{
+    padding-top: 1.6rem;
   }
 
   /* SOBRE: vira 1 coluna */
@@ -736,6 +734,10 @@ section {
   }
 
   /* GALERIA (MELHORADA) */
+
+  .galeria__row{
+    grid-template-columns: minmax(0, 1fr);
+  }
 
   .galeria__grid{
     grid-template-columns: repeat(2, 1fr);
