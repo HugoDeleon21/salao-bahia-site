@@ -253,6 +253,8 @@ section {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 18px;
+  max-width: 900px;
+  margin: 0 auto;
 }
 
 .galeria__item{
@@ -350,7 +352,7 @@ section {
 
 .servicos__item img{
   width: 100%;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
   display: block;
   position: relative;
@@ -812,5 +814,8 @@ section {
   .galeria__item--wide,
   .galeria__item--tall{
     grid-column: auto;
+  }
+.servicos__item img{
+    aspect-ratio: 1 / 1; 
   }
 }
